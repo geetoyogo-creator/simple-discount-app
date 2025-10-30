@@ -1,0 +1,15 @@
+{
+  "name": "simple-discount-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node discount-function.js",
+    "api-test": "node api-test.js",
+    "integration": "node discount-integration.js",
+    "real-test": "node test-real-customer.js",
+    "list-customers": "node list-customers.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
